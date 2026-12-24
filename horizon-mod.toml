@@ -1,0 +1,15 @@
+id = "endless_trades"
+name = "Endless Trades"
+version = "1.1.0"
+description = "Villagers and wandering traders near a player never run out of stock: every trade can be used a million times before it locks. Prices no longer go up as trades are used."
+authors = ["fohystanXD"]
+api = "0.3"
+side = "server"
+capabilities = ["players", "entities", "server-commands"]
+minecraft = "26.3"
+license = "MIT"
+
+[contact]
+homepage = "https://github.com/fohystanXD/endless-trades"
+sources = "https://github.com/fohystanXD/endless-trades"
+issues = "https://github.com/fohystanXD/endless-trades/issues"
